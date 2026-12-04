@@ -22,3 +22,6 @@ python Assessment\Task2.py
 ```
 
 Generated files are written to `Assessment`.
+
+Task 2 reads the included synthetic five-row CSV at
+`Assessment\employees.csv`.
