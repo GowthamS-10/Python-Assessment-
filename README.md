@@ -25,3 +25,14 @@ Generated files are written to `Assessment`.
 
 Task 2 reads the included synthetic five-row CSV at
 `Assessment\employees.csv`.
+
+## Task 3
+
+Task 3 fetches demo users from JSONPlaceholder and verifies HMAC signatures
+locally. It requires internet access and the `API_KEY` and `WEBHOOK_SECRET`
+environment variables. A local `.env` can provide them; Git ignores `.env`
+files, and none are committed.
+
+```powershell
+python Assessment\Task3.py
+```
